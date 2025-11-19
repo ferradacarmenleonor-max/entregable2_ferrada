@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #4a6fa1;
+}
+
+.supplement-item {
+    background: #ffffff;
+    border: 1px solid #d9e2ec;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+button {
+    background: #87a8d0;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6d8cb3;
+}
+
+#cart-container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
